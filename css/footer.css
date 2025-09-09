@@ -1,0 +1,62 @@
+/* Footer Styles */
+.footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 6.4rem 0 1.6rem;
+  }
+  
+  .footer__wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4.8rem;
+    margin-bottom: 4.8rem;
+  }
+  
+  .footer__logo h2 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 0.8rem;
+    color: var(--white);
+  }
+  
+  .footer__logo p {
+    font-size: 1.6rem;
+    color: rgba(255, 255, 255, 0.7);
+  }
+  
+  .footer__links {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3.2rem;
+  }
+  
+  .footer__links-column h3 {
+    font-size: 1.8rem;
+    color: var(--accent-color);
+    margin-bottom: 1.6rem;
+  }
+  
+  .footer__links-column ul li {
+    margin-bottom: 0.8rem;
+  }
+  
+  .footer__links-column ul li a {
+    color: rgba(255, 255, 255, 0.7);
+    transition: var(--transition);
+  }
+  
+  .footer__links-column ul li a:hover {
+    color: var(--white);
+  }
+  
+  .footer__bottom {
+    text-align: center;
+    padding-top: 2.4rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .footer__bottom p {
+    font-size: 1.4rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 0;
+  }

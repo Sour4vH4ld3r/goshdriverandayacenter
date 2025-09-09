@@ -1,0 +1,53 @@
+/* About Section Styles */
+.about {
+    background-color: #F8FAFC;
+  }
+  
+  .about__wrapper {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 4.8rem;
+    align-items: center;
+  }
+  
+  .about__content {
+    padding-right: 2.4rem;
+  }
+  
+  .about__content .section-header {
+    text-align: left;
+    margin-bottom: 3.2rem;
+  }
+  
+  .about__text {
+    font-size: 1.6rem;
+    margin-bottom: 2.4rem;
+    color: var(--dark-color);
+  }
+  
+  .about__image {
+    position: relative;
+    height: 100%;
+    min-height: 40rem;
+    border-radius: var(--rounded);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+  
+  .about__image::after {
+    content: '';
+    position: absolute;
+    top: 1.6rem;
+    right: -1.6rem;
+    width: 100%;
+    height: 100%;
+    border: 3px solid var(--accent-color);
+    border-radius: var(--rounded);
+    z-index: -1;
+  }
+  
+  .about__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }

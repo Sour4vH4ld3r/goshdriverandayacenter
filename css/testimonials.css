@@ -1,0 +1,130 @@
+/* Testimonials Section Styles */
+.testimonials {
+    background-color: var(--white);
+  }
+  
+  .testimonials__slider {
+    max-width: 76.8rem;
+    margin: 0 auto;
+    position: relative;
+  }
+  
+  .testimonials__container {
+    position: relative;
+    height: 30rem;
+    overflow: hidden;
+  }
+  
+  .testimonial-card {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #F8FAFC;
+    border-radius: var(--rounded);
+    padding: 3.2rem;
+    box-shadow: var(--shadow);
+    opacity: 0;
+    transform: translateX(50px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .testimonial-card--active {
+    opacity: 1;
+    transform: translateX(0);
+    z-index: 1;
+  }
+  
+  .testimonial-card__content {
+    flex-grow: 1;
+  }
+  
+  .testimonial-card__content p {
+    font-size: 1.8rem;
+    font-style: italic;
+    line-height: 1.6;
+    position: relative;
+    padding: 0 2.4rem;
+  }
+  
+  .testimonial-card__content p::before,
+  .testimonial-card__content p::after {
+    content: '"';
+    font-size: 4.8rem;
+    color: var(--accent-color);
+    opacity: 0.3;
+    position: absolute;
+  }
+  
+  .testimonial-card__content p::before {
+    top: -2rem;
+    left: 0;
+  }
+  
+  .testimonial-card__content p::after {
+    bottom: -4rem;
+    right: 0;
+  }
+  
+  .testimonial-card__author {
+    margin-top: 2.4rem;
+    text-align: right;
+  }
+  
+  .testimonial-card__author h4 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 0.4rem;
+  }
+  
+  .testimonial-card__author p {
+    font-size: 1.4rem;
+    color: var(--gray-color);
+    margin-bottom: 0;
+  }
+  
+  .testimonials__navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3.2rem;
+  }
+  
+  .testimonials__btn {
+    background-color: transparent;
+    border: none;
+    color: var(--primary-color);
+    font-size: 2.4rem;
+    cursor: pointer;
+    padding: 0.8rem;
+    transition: var(--transition);
+  }
+  
+  .testimonials__btn:hover {
+    color: var(--accent-color);
+  }
+  
+  .testimonials__dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.8rem;
+    margin: 0 1.6rem;
+  }
+  
+  .testimonials__dot {
+    width: 1.2rem;
+    height: 1.2rem;
+    border-radius: 50%;
+    background-color: #E5E7EB;
+    cursor: pointer;
+    transition: var(--transition);
+  }
+  
+  .testimonials__dot--active {
+    background-color: var(--primary-color);
+  }
